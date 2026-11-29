@@ -31,7 +31,7 @@
 ## 下载
 
 - **安卓版 5.8**：[ssts-v5.8.apk](https://github.com/whykang/ssts--Android/releases/download/v5.8/ssts-v5.8.apk)
-- **iOS 版 5.8**（未签名 ipa，需要 iOS 15 及以上，低版本兼容性未充分测试）：[ssts-ios-5.8-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v5.8/ssts-ios-5.8-unsigned.ipa)
+- **iOS 版 5.8.1**（未签名 ipa，需要 iOS 15 及以上，低版本兼容性未充分测试）：[ssts-ios-5.8.1-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v5.8/ssts-ios-5.8.1-unsigned.ipa)
 - **插件包 5.7**（Android / iOS / Mac / Windows 通用）：[Sources-v5.7.zip](https://github.com/whykang/ssts--Android/releases/download/v5.7/Sources-v5.7.zip)
 - **在线导入插件**：不用下载文件，在“插件”页选择从网址导入，填入下面的地址即可（国内网络可直接访问）
 
@@ -41,7 +41,11 @@
 
 - 历史版本：[Releases](https://github.com/whykang/ssts--Android/releases)
 
-## 最近更新（5.8）
+## 最新更新（iOS 5.8.1）
+
+- 修复 iOS 15 无法导入插件的问题。
+
+## 5.8 更新
 
 ### 安卓 & iOS 共同更新
 
