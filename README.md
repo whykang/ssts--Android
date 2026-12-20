@@ -28,13 +28,13 @@
 
 一个聚合听书工具。程序本身只是播放器，不带任何内容：听书源来自用户导入的**插件**，也可以听自己网盘和手机里的音频。
 
-## 下载（6.0）
+## 下载（6.1）
 
-- **安卓版 6.0**（Android 7.0 及以上）：[ssts-v6.0.apk](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-v6.0.apk)
-- **iOS 插件版 6.0**（iOS 15 及以上，未签名，需自行签名安装）：[ssts-ios-6.0-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa)
+- **安卓版 6.1**（Android 7.0 及以上）[64 位 ARM 推荐下载](https://github.com/whykang/ssts--Android/releases/download/v6.1/app-arm64-v8a-release.apk) · [32 位 ARM 下载](https://github.com/whykang/ssts--Android/releases/download/v6.1/app-armeabi-v7a-release.apk)
+- **iOS 插件版 6.1**（iOS 15 及以上，未签名，需自行签名安装）：[ssts-ios-6.1-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa)
 - **ebook 电子书插件合集**（9 个书源供参考）：[ebook.zip](https://gitee.com/whykan/ssxz/raw/master/ebook.zip)
 - **听书插件包 5.7**：[Sources-v5.7.zip](https://github.com/whykang/ssts--Android/releases/download/v5.7/Sources-v5.7.zip)
-- 完整更新说明：[6.0 Release](https://github.com/whykang/ssts--Android/releases/tag/v6.0) · 历史版本：[Releases](https://github.com/whykang/ssts--Android/releases)
+- 完整更新说明：[6.1 Release](https://github.com/whykang/ssts--Android/releases/tag/v6.1) · 历史版本：[Releases](https://github.com/whykang/ssts--Android/releases)
 
 在“插件”页选择“从网址导入”，粘贴对应的直链即可；也可下载 ZIP 后从文件导入。
 
@@ -50,20 +50,63 @@ https://gitee.com/whykan/ssxz/raw/master/ebook.zip
 https://gitee.com/whykan/ssxz/raw/master/Sources-v5.7.zip
 ```
 
-## 最新更新（6.0）
+## 最新更新（6.1）
 
-- 新增**网盘支持显示电子书**，并增加**电子书插件支持**，提供 9 个电子书书源供参考。
-- 新增**单曲循环 / 列表循环**切换，每本书独立记忆，默认顺序播放，并支持云同步。
-- 新增**详细听书统计页面**，支持按书排行、24 小时时段、星期分布、连续打卡与 12 周热力图，并修复热力图星期标签对齐。
-- 新增**首次预缓存延迟**设置，默认播放满 2 分钟后开始；试听选书时不立刻下载，也不误删旧缓存。
-- 新增**外部打开 / 导入单本电子书**，支持 TXT / EPUB / PDF / MOBI / AZW3 / AZW。
-- 新增**书架书籍信息编辑**功能，支持编辑书名、作者和演播。
-- 修复**本地音频与网盘章节排序错乱**，支持中文数字、全角数字、上 / 中 / 下分集、去后缀与忽略大小写。
-- 修复**插件版 iOS 本地文件夹无法选择**的问题。
-- 修复**“已下载”列表不同步书架最新封面**的问题。
-- 修复**定时按集关闭**播完重开后仍从上一集重播的 Bug。
-- 修复**Android 13 无封面时通知栏播放器背景发白**的问题。
-- 优化**倍速滑块与刻度对齐**，修复**安卓书签 / 已下载页居中错位**的问题。
+为了更好的持续维护本软件，本版本开始加入了 pro 用户专属功能。
+
+### 🎧 播放体验
+
+- 全新设计播放界面，优化操作布局与视觉效果。
+- 新增播放器主题，支持经典、沉浸、黑胶、极简、文稿五种风格，经典模式免费，其他主题为 **Pro 专属**。
+- 新增高级音效，提供多种听感选择。**【Pro】**
+- 新增智能识别并跳过片头片尾，保留手动设置。**【Pro】**
+- 优化跳过静音算法，减少轻声、呼吸声及句尾被误删的问题。
+- 新增通知栏按钮布局，支持默认、听书、切集三种模式。
+- 优化循环播放按钮及章节切换体验。
+
+### 📝 智能文稿
+
+- 新增音频文稿识别功能，支持普通话、粤语、英语、日语及自动识别。
+- 支持文稿实时滚动、同步高亮、点击文字跳转播放。
+- 支持文稿搜索及全书搜索。
+- 支持优先读取已有字幕和内嵌歌词，不消耗识别次数。
+- 支持打开文稿时自动识别，可手动关闭。
+- 支持 HLS 分段点播音频识别，优先识别当前播放位置附近的内容。
+- 识别模型按需下载。
+- 普通用户可免费体验 3 次文稿识别。
+- 无限次文稿识别。**【Pro】**
+
+### ☁️ 网盘与阅读
+
+- 新增迅雷云盘支持。
+- 优化网盘登录页面及显示适配。
+- 优化网盘在线播放稳定性。
+- 增强 EPUB 电子书解析能力，提升本地及网盘电子书兼容性。
+
+### 🎨 界面优化
+
+- 优化书架首页、迷你播放器及底部导航栏。
+- 优化章节目录、定时关闭、倍速和音量弹窗。
+- 精简设置页面，减少冗余说明。
+- 优化小屏幕及大字号显示效果。
+- 全新设计 Pro 会员界面。
+
+### 👑 Pro 会员
+
+- 新增卡密激活及会员授权管理。
+- 支持原设备重装后自动恢复会员授权。
+- 优化设备 ID 获取及授权验证机制。
+- 新增购买卡密前的确认提示。
+
+### 🛠️ 性能优化与问题修复
+
+- 优化应用启动速度，减少启动白屏时间。
+- 优化页面加载及列表滚动流畅度。
+- 修复按集定时关闭可能导致的闪退问题。
+- 修复部分音源反复加载、暂停及循环重试问题。
+- 修复朗读过程中异常暂停及崩溃问题。
+- 优化后台播放稳定性。
+- 修复其他已知问题，提升整体使用体验。
 
 ## 界面预览
 
